@@ -61,7 +61,7 @@ jobs:
     # additive — it CANNOT fail a merge.
     continue-on-error: true
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           # react-doctor needs the full history for any diff computation
           # the action chooses to do internally. fetch-depth: 0 == full
